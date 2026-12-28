@@ -57,7 +57,7 @@
     "jest-environment-jsdom": "^30.5.2",
     "react": "^19.3.1",
     "semantic-release": "^26.0.1",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "typescript": "^6.0.3"
   }
 }
